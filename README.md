@@ -72,3 +72,7 @@ See [docs/adr](docs/adr).
 ## Licence
 
 [MIT](LICENSE)
+
+## Releases
+
+A push to `main` that passes the release checks creates a release, even for docs or CI changes. Features and breaking changes keep their usual version bumps; other changes get a patch release. Rapid pushes can be combined into one release.
